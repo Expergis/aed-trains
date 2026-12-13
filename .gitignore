@@ -1,0 +1,19 @@
+# Build output
+target/
+out/
+bin/
+*.class
+
+# Runtime state
+stored_network.dat
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+
+# Archives
+*.zip
